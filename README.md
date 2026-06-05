@@ -13,7 +13,7 @@ Open to remote opportunities in cloud engineering and DevOps.
 
 ### Featured project
 
-**[Azure Full-Stack DevOps Pipeline](https://github.com/[YOUR_USERNAME]/[REPO_NAME])**
+**[Azure Full-Stack DevOps Pipeline](https://github.com/mikhael-fourie/fintrack-cloud)**
 A production-style cloud deployment covering the full DevOps lifecycle — from infrastructure provisioning to automated deployment.
 
 - React + Node.js + PostgreSQL, containerised with Docker
@@ -35,7 +35,7 @@ Secure Linux VM deployment on Azure with Terraform — SSH key auth, NSGs, and m
 
 ### Stack
 
-`Azure` `Terraform` `Docker` `GitHub Actions` `React` `Node.js` `PostgreSQL` `Linux` `Bash`
+`Azure` `Terraform` `Docker` `GitHub Actions` `React` `Node.js` `PostgreSQL` `Linux` `Bash` `JavaScript`
 
 ---
 
