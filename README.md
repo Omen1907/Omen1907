@@ -1,51 +1,48 @@
-<!-- 
-  MIKHAEL FOURIE — GitHub Profile README
-  Instructions: replace anything in [SQUARE BRACKETS] before publishing.
-  Delete this comment block before publishing.
--->
+Cloud & DevOps engineer with hands-on experience across Microsoft Azure and AWS — Terraform, Bicep, Docker, CI/CD automation, and serverless architecture. Self-taught, documentation-first. Open to remote opportunities in cloud engineering and DevOps.
 
-# Mikhael Fourie
 
-Cloud & DevOps engineer focused on Microsoft Azure infrastructure, Terraform, and CI/CD automation.
-Open to remote opportunities in cloud engineering and DevOps.
+Featured projects
 
----
+Azure Full-Stack DevOps Pipeline — A production-style cloud deployment covering the full DevOps lifecycle, from infrastructure provisioning to automated deployment.
 
-### Featured project
 
-**[Azure Full-Stack DevOps Pipeline](https://github.com/mikhael-fourie/fintrack-cloud)**
-A production-style cloud deployment covering the full DevOps lifecycle — from infrastructure provisioning to automated deployment.
+React + Node.js + PostgreSQL, containerised with Docker
+All Azure infrastructure managed with Terraform (remote state in Azure Storage)
+End-to-end GitHub Actions CI/CD pipeline on every push
+Deployed via WSL and Linux to Microsoft Azure
 
-- React + Node.js + PostgreSQL, containerised with Docker
-- All Azure infrastructure managed with Terraform (remote state in Azure Storage)
-- End-to-end GitHub Actions CI/CD pipeline on every push
-- Deployed via WSL and Linux to Microsoft Azure
 
----
+AI-Enhanced Serverless Web App — Full-stack serverless application on AWS with a generative-AI content layer. (push this repo with the README from earlier before updating this link)
 
-### Other projects
 
-**[Azure Enterprise Landing Zone (Bicep)](https://github.com/[YOUR_USERNAME]/azure-enterprise-landing-zone)**
-Structured Azure landing zone using Bicep — VMs, VNets, NSGs, RBAC, and Azure Monitor.
+AWS Lambda (Python) + API Gateway, backed by DynamoDB
+Amazon Bedrock (Claude 3.5 Sonnet) rewrites stored content dynamically
+Static frontend hosted via AWS Amplify, least-privilege IAM roles
 
-**[Terraform Azure Secure VM](https://github.com/[YOUR_USERNAME]/terraform-azure-secure-vm)**
-Secure Linux VM deployment on Azure with Terraform — SSH key auth, NSGs, and monitoring.
 
----
 
-### Stack
+Other projects
 
-`Azure` `Terraform` `Docker` `GitHub Actions` `React` `Node.js` `PostgreSQL` `Linux` `Bash` `JavaScript`
+Azure Enterprise Landing Zone (Bicep) — Structured Azure landing zone using Bicep — VMs, VNets, NSGs, RBAC, and Azure Monitor. (confirm this repo name is correct)
 
----
+Event-Driven File Processor (AWS Serverless) — S3-triggered file processing pipeline using Lambda and SNS for automated notifications.
 
-### Certifications
+Terraform Azure Secure VM — Secure Linux VM deployment on Azure with Terraform — SSH key auth, NSGs, and monitoring.
 
-- Microsoft Certified: Azure Administrator Associate (AZ-104)
-- Microsoft Certified: Azure Fundamentals (AZ-900)
 
----
+Stack
 
-### Connect
+Azure AWS Terraform Bicep Docker GitHub Actions Python React Node.js PostgreSQL Linux Bash JavaScript
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mikhael_Fourie-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/mikhael-fourie-90b7a32a0)
+
+Certifications
+
+
+Microsoft Certified: Azure Administrator Associate (AZ-104)
+Microsoft Certified: Azure Fundamentals (AZ-900)
+
+
+
+Connect
+
+LinkedIn
